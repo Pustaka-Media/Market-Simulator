@@ -1,2 +1,1 @@
-# Market-Simulator-
-Game Simulasi Mengelola Supermarket. 
+# Market Simulator 
